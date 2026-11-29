@@ -9,7 +9,7 @@ body {
   /*background: #eaeae4;*/
   font-size: 15px;
   line-height: 1.4;
-  background: #a2a2a2;
+  /*background: #a2a2a2;*/
 }
 
 h1 {
@@ -56,9 +56,10 @@ hr.thin {
 #header-wrapper {
   /*background: #eaeae4;*/
   width: 900px;
-  background: #f8f8f8;
+  background: #ebebeb;
   padding: 20px 70px 20px 70px;
   margin: 0 auto;
+  /*background: #a2a2a2;*/
 }
 
 #header {
